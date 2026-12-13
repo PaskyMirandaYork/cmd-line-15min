@@ -455,9 +455,6 @@ This will delete not only the directory, but all files within the directory.
 
 ## Summary
 
-::: callout-tip
-### What we covered
-
 In this session you have:
 
 -   Learned what a file system is and how files and directories are organised in a hierarchy
@@ -471,4 +468,3 @@ In this session you have:
 -   Deleted files with `rm`, remembering that deletion is permanent
 
 Well done, you now have the basics you need to start working at the command line!
-:::
