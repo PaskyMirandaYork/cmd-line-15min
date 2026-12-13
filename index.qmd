@@ -452,3 +452,23 @@ rm -r backup
 ```
 
 This will delete not only the directory, but all files within the directory.
+
+## Summary
+
+::: callout-tip
+### What we covered
+
+In this session you have:
+
+-   Learned what a file system is and how files and directories are organised in a hierarchy
+-   Learned what the root and home directories are on your operating system
+-   Learned the difference between absolute and relative file paths
+-   Seen what a shell is and why the command line is useful
+-   Used `pwd` to find where you are and `ls` to see what's around you
+-   Moved around the file system with `cd`
+-   Created directories with `mkdir`
+-   Copied files with `cp`
+-   Deleted files with `rm`, remembering that deletion is permanent
+
+Well done, you now have the basics you need to start working at the command line!
+:::
